@@ -1,0 +1,40 @@
+/* Links */
+a {
+    text-decoration: none;
+    color: black;
+}
+a:hover {
+    background: orange;
+    border-radius: 5px;
+}
+
+/* Buttons */
+.btn:hover {
+    background: orange;
+    border-radius: 5px;
+    transform: scale(1.1);
+}
+
+/* Back to Top button */
+#backToTop {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    display: none;
+    z-index: 1050;
+}
+.btn{
+    border: none;
+}
+
+/* Bootstrap Card hover effect */
+.card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+/* Card zoom on hover */
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(223, 215, 215, 0.2);
+}
+
